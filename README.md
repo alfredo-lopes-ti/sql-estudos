@@ -1,6 +1,6 @@
-# sql-estudos 🗄️
+# SQL-conceitos 🗄️
 
-> Estudos progressivos de SQL com PostgreSQL — do básico ao avançado, com foco em contextos reais de ERP e sistemas corporativos.
+> Estudos progressivos de SQL — do básico ao avançado, com foco em contextos reais de ERP e sistemas corporativos.
 
 ![Status](https://img.shields.io/badge/status-em%20progresso-blue)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-316192?logo=postgresql&logoColor=white)
